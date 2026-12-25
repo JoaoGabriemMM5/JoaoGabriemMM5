@@ -1,9 +1,8 @@
 # João Gabriel Marques de Miranda
 
-**`Desenvolvedor`**
+**`ADS | Infraestrutura e Redes`**
 
-Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí no Paraná. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UTFPR. 
-
+Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí no Paraná. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na UTFPR. Conhecimentos práticos em administração de servidores Linux, redes e virtualização. Experiência em ambientes de laboratório com configuração de acesso remoto (SSH), regras de firewall, VPN e troubleshooting de conectividade.
 <p align="left">
     <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
         <img 

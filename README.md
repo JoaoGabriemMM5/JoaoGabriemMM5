@@ -54,22 +54,39 @@ Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí 
 
 <img 
     align="left" 
-    alt="TypeScript"
+    alt="mySql"
     title="TypeScript" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
 />
-
+          
 <img 
     align="left" 
     alt="React"
     title="React" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
 />
 
+<img 
+    align="left" 
+    alt="digitalocean" 
+    title="DigitalOcean"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/digitalocean/digitalocean-original-wordmark.svg"
+/>
+
+<img 
+    align="left" 
+    alt="java"
+    title="Java"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" 
+/>
 
 <img 
     align="left" 
@@ -80,14 +97,7 @@ Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+
 
 <img
     align="left" 
@@ -98,14 +108,7 @@ Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
 />
 
-<img 
-    align="left" 
-    alt="Neo4j"
-    title="Cypher"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neo4j/neo4j-original.svg" 
-/>
+
 
 <br/>
 <br/>
@@ -121,8 +124,8 @@ Me chamo João Gabriel Marques de Miranda, tenho 23 anos e sou natural de Uraí 
     src="https://github-readme-stats.vercel.app/api?username=JoaoGabriemMM5&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
 
-<img 
-      align="left" 
+  <img 
+     align="left" 
       alt="GitHub Stats" 
       height="200" 
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoGabriemMM5&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
